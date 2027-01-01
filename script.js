@@ -51,7 +51,11 @@ const updateStatus = (msg) => {
 };
 
 // --- EDITOR LOGIC ---
-require.config({ paths: { 'vs': 'https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.52.0/min/vs' } });
+require.config({
+    paths: {
+        vs: 'https://cdn.jsdelivr.net/gh/s-pro-v/loaderr@main/vs'
+    }
+});
 
 require(['vs/editor/editor.main'], function () {
     // Poczekaj na załadowanie motywów z monaco-styles.js
